@@ -1,0 +1,50 @@
+import { Text, View } from 'react-native';
+import { StyleSheet } from 'react-native';
+import { Image } from 'react-native';
+
+export default function Index() {
+ return (
+   <View>
+    <View style={styles.firstView}>
+      <Image source={require('./minha-imagem.jpg')} style={styles.image}/>
+
+      <Text style={styles.textName}>
+        Guilherme Cherpinski
+      </Text>
+
+      <Text style={styles.workText}>
+        Desenvolvedor Back-End
+      </Text>
+    </View>
+   </View>
+ );
+}
+
+const styles = StyleSheet.create({
+  firstView : {
+    backgroundColor : "purple",
+    borderBottomLeftRadius : 15,
+    borderBottomRightRadius : 15,
+    height : 240,
+  },
+  image : {
+    borderRadius : 75,
+    height : 150,
+    alignSelf : "center",
+    marginTop : 20,
+    resizeMode : "cover",
+  },
+  textName : {
+    fontSize : 20,
+    textAlign : "center",
+    fontWeight : "bold",
+    marginTop : 15,
+    color : "white",
+  },
+  workText : {
+    textAlign : "center",
+    fontSize : 12,
+    color : "white",
+  }
+
+})

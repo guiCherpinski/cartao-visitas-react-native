@@ -1,0 +1,33 @@
+import { Text, View } from 'react-native';
+import { StyleSheet } from 'react-native';
+import { Image } from 'react-native';
+
+export default function Index() {
+ return (
+   <View>
+    <Image source={require('./minha-imagem.jpg')} style={styles.image}/>
+
+    <Text style={styles.textName}>
+      Guilherme Cherpinski
+    </Text>
+
+   </View>
+ );
+}
+
+const styles = StyleSheet.create({
+  image : {
+    width : 150,
+    borderRadius : 75,
+    height : 150,
+    alignSelf : "center",
+    marginTop : 20,
+  },
+  textName : {
+    fontSize : 20,
+    textAlign : "center",
+    fontWeight : "bold",
+    marginTop : 15,
+  }
+
+})
